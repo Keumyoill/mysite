@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>기획서 | 디지털 전시 아카이브</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      color: #222;
+      background: #e9eaec;
+      font: 1rem/1.75 "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    .paper { max-width: 820px; min-height: 1100px; margin: 0 auto; padding: 64px; background: #fff; border: 1px solid #d3d5d9; }
+    h1, h2, p, ul { margin: 0; }
+    .label { display: inline-block; padding: 2px 12px; border: 1px solid #222; font-size: 1rem; font-weight: 700; }
+    .site { margin-top: 16px; padding-bottom: 20px; border-bottom: 2px solid #222; }
+    section { margin-top: 40px; }
+    h2 { margin-bottom: 14px; font-size: 1.25rem; line-height: 1.4; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 12px 16px; border: 1px solid #c4c7cc; text-align: left; vertical-align: top; }
+    th { width: 11em; background: #f4f5f6; font-weight: 700; }
+    ul { padding-left: 1.2em; }
+    @media (max-width: 600px) {
+      body { padding: 0; }
+      .paper { padding: 32px 20px; border: 0; }
+      th { width: 7em; }
+      th, td { padding: 10px; }
+    }
+    @media print {
+      body { padding: 0; background: #fff; }
+      .paper { min-height: 0; padding: 0; border: 0; }
+      tr { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="paper">
+    <header>
+      <h1 class="label">기획서</h1>
+      <p class="site">디지털 전시 아카이브 (가칭) · 작성일 2026년 12월 23일</p>
+    </header>
+
+    <section>
+      <h2>1. 나에 대해</h2>
+      <table>
+        <tr>
+          <th scope="row">만들고 싶은 것</th>
+          <td>내 미감을 보여 줄 나만의 저장소. 이미지와 출처를 함께 올리고, 디지털 전시처럼 둘러볼 수 있는 아카이브 사이트</td>
+        </tr>
+        <tr>
+          <th scope="row">좋아하는 것</th>
+          <td>R&amp;B와 국내 힙합 듣기, 감도 높은 패션 브랜드 찾아보기</td>
+        </tr>
+        <tr>
+          <th scope="row">보여주고 싶은 나</th>
+          <td>트렌디하고 힙한, 미감이 좋은 감도 높은 디자이너 또는 아티스트</td>
+        </tr>
+        <tr>
+          <th scope="row">닮고 싶은 느낌</th>
+          <td>강한 레드 바탕에서 검은 고양이가 눈만 내밀고 있는 이미지</td>
+        </tr>
+      </table>
+    </section>
+    <section>
+      <h2>2. 사이트의 목표</h2>
+      <table>
+        <tr>
+          <th scope="row">① 보는 대상<br>(제안)</th>
+          <td><ul><li>내 취향과 감각이 궁금한 회사 담당자, 같이 일할 사람</li><li>새로운 영감을 찾는 사람</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">② 보여줄 것</th>
+          <td><ul><li>내가 모은 이미지와 그 출처</li><li>이미지를 고르고 엮는 내 미감</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">③ 다 보고 나서 하게 하고 싶은 것<br>(제안)</th>
+          <td><ul><li>다른 전시도 이어서 본다</li><li>출처를 눌러 원래 작품을 찾아본다</li><li>내 포트폴리오를 보러 간다</li></ul></td>
+        </tr>
+      </table>
+    </section>
+    <section>
+      <h2>3. 사이트 구성 (제안)</h2>
+      <table>
+        <tr>
+          <th scope="row">입구</th>
+          <td>전시 제목과 대표 이미지 한 장. 들어가면 전시가 시작된다.</td>
+        </tr>
+        <tr>
+          <th scope="row">전시실</th>
+          <td>주제별로 고른 이미지를 전시장 벽을 따라 걷듯 한 점씩 크게 본다. 주제 예: 레드, 실루엣, 힙합과 옷</td>
+        </tr>
+        <tr>
+          <th scope="row">작품 보기</th>
+          <td>이미지를 누르면 크게 보이고, 미술관 설명표처럼 제목과 출처가 옆에 나온다.</td>
+        </tr>
+        <tr>
+          <th scope="row">저장소</th>
+          <td>모은 이미지를 같은 크기로 한눈에 보고, 주제나 색으로 골라 본다.</td>
+        </tr>
+        <tr>
+          <th scope="row">소개</th>
+          <td>이 아카이브를 만든 이유와 나에 대한 짧은 글, 포트폴리오로 가는 길</td>
+        </tr>
+      </table>
+    </section>
+    <section>
+      <h2>4. 이미지마다 함께 적을 것 (제안)</h2>
+      <table>
+        <tr>
+          <th scope="row">꼭 적을 것</th>
+          <td><ul><li>제목</li><li>만든 사람 또는 브랜드</li><li>출처 주소</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">있으면 좋은 것</th>
+          <td><ul><li>만들어진 연도</li><li>주제와 색</li><li>고른 이유 한 줄</li></ul></td>
+        </tr>
+      </table>
+    </section>
+    <section>
+      <h2>5. 정해야 할 것</h2>
+      <table>
+        <tr>
+          <th scope="row">사이트 이름</th>
+          <td>아직 정하지 않음</td>
+        </tr>
+        <tr>
+          <th scope="row">포트폴리오와의 관계</th>
+          <td>따로 된 사이트로 만들지, 지금 포트폴리오의 Archive 페이지를 전시로 키울지</td>
+        </tr>
+        <tr>
+          <th scope="row">이미지 올리는 방법</th>
+          <td><ul><li>파일에 직접 추가하기: 간단하고 비용이 없다.</li><li>사이트에서 바로 올리기: 편하지만 로그인과 저장 공간이 따로 필요하다.</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">이미지 사용 기준</th>
+          <td>출처를 적어도 허락 없이 쓸 수 없는 이미지가 있다. 직접 찍은 것, 허락받은 것, 사용이 허용된 것만 올릴지 정한다.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>6. 참고 사이트</h2>
+      <table>
+        <tr>
+          <th scope="row">사이트</th>
+          <td>YZA Voku (<a href="https://www.yzavoku.com/?ref=siteinspire">yzavoku.com</a>)</td>
+        </tr>
+        <tr>
+          <th scope="row">어떤 사이트인가</th>
+          <td>AI로 이미지와 영상을 만드는 비주얼 아티스트의 사이트. 블랙과 레드의 강한 이미지가 화면을 가득 채운다.</td>
+        </tr>
+        <tr>
+          <th scope="row">참고할 점<br>(제안)</th>
+          <td><ul><li>전시실: 큰 이미지를 옆으로 이어 붙이고, 작은 이미지들을 원 모양으로 둘러 골라 보게 한다.</li><li>저장소: 흰 바탕에 작은 이미지를 번호와 함께 넓은 간격으로 늘어놓는다.</li><li>종류별로 나누어 본다(Film, Image, Video-Loop).</li><li>글과 메뉴를 아주 작게 두어 이미지가 주인공이 된다.</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">다르게 할 점<br>(제안)</th>
+          <td>이 사이트는 직접 만든 작품을 보여 주지만, 나는 모은 이미지도 보여 준다. 그래서 이미지마다 출처를 잘 보이게 둔다.</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
