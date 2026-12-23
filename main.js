@@ -18,11 +18,14 @@ function link(href, text, newTab) {
   return a;
 }
 
+// 페이지는 html 폴더 안에 있어서, 이미지와 PDF는 한 단계 위에서 찾습니다.
+const fromRoot = (path) => (/^https?:/.test(path) ? path : `../${path}`);
+
 // 이미지가 없거나 파일을 찾지 못하면 빈칸을 보여 줍니다.
 function picture(src, alt) {
   if (!src) return el("div", "placeholder", "Image to come");
   const img = el("img");
-  img.src = src;
+  img.src = fromRoot(src);
   img.alt = alt || "";
   img.addEventListener("error", () => img.replaceWith(el("div", "placeholder", `Image not found: ${src}`)));
   return img;
@@ -142,7 +145,7 @@ const pages = {
         el("div", "",
           el("p", "large", brand.summary),
           el("ul", "points", ...brand.points.map((point) => el("li", "", point))),
-          brand.pdf && el("p", "", link(brand.pdf, "Open the full analysis (PDF)", true))
+          brand.pdf && el("p", "", link(fromRoot(brand.pdf), "Open the full analysis (PDF)", true))
         )
       ),
       gallery(brand.pages.map((image, i) => ({ image, name: `${brand.name}, page ${i + 1}` })), "two slide", false)
@@ -160,7 +163,7 @@ const pages = {
         el("div", "portrait", picture(p.image, "Portrait of Keum Yihyeon")),
         el("div", "",
           el("p", "large", p.intro),
-          p.resume && el("p", "resume", link(p.resume, "Open résumé (PDF)", true)),
+          p.resume && el("p", "resume", link(fromRoot(p.resume), "Open résumé (PDF)", true)),
           ...p.sections.map((section) => el("section", "facts",
             el("h2", "", section.title),
             el("ul", "", ...section.items.map((item) => el("li", "",
