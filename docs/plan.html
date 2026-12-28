@@ -18,7 +18,15 @@
     h1, h2, p, ul { margin: 0; }
     a { color: inherit; text-underline-offset: 0.25em; }
     .label { display: inline-block; padding: 4px 14px; color: #fff; background: #030303; font-size: 1rem; font-weight: 700; }
-    .site { margin-top: 16px; color: #595d63; }
+    h1 { margin-top: 28px; font: 800 clamp(3rem, 11vw, 6.5rem)/1 "Archivo", sans-serif; font-stretch: 125%; letter-spacing: -0.05em; }
+    .intro { margin-top: 16px; font-size: clamp(1.125rem, 2.4vw, 1.5rem); line-height: 1.5; }
+    .info { display: flex; flex-wrap: wrap; gap: 8px 40px; margin: 32px 0 0; }
+    .info div { display: flex; gap: 12px; }
+    .info dt { color: #595d63; }
+    .info dd { margin: 0; font-weight: 600; }
+    /* 필수와 나중에 이름표 */
+    .tag { display: inline-block; min-width: 4.5em; padding: 2px 12px; border: 1px solid #d80002; color: #fff; background: #d80002; font-size: 0.9375rem; font-weight: 700; text-align: center; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    .tag.later { border-color: #8b9097; color: #45494f; background: #fff; }
     section { margin-top: 72px; }
     h2 { padding-bottom: 14px; border-bottom: 2px solid #030303; font-size: 1.5rem; font-weight: 800; line-height: 1.35; letter-spacing: -0.02em; }
     table { width: 100%; border-collapse: collapse; }
@@ -47,7 +55,7 @@
       .paper { padding: 36px 22px 72px; }
       section { margin-top: 52px; }
       table, tbody, tr, th, td { display: block; width: 100%; }
-      th { padding: 16px 0 2px; border-bottom: 0; }
+      th { padding: 16px 0 4px; border-bottom: 0; }
       td { padding: 0 0 16px; }
       th[colspan] { padding: 32px 0 10px; border-bottom: 1px solid #e2e3e6; }
       .colors { gap: 10px; }
@@ -59,8 +67,13 @@
 <body>
   <main class="paper">
     <header>
-      <h1 class="label">기획서</h1>
-      <p class="site">Keum Yihyeon · 작성일 2026년 12월 23일</p>
+      <p class="label">기획서</p>
+      <h1>keumyoill</h1>
+      <p class="intro">Today is keumyoill.</p>
+      <dl class="info">
+        <div><dt>작성일</dt><dd>2026년 12월 23일</dd></div>
+        <div><dt>작성자</dt><dd>금이현</dd></div>
+      </dl>
     </header>
 
     <section>
@@ -235,12 +248,20 @@
       <h2>6. 핵심 기능</h2>
       <table>
         <tr>
-          <th scope="row">필수</th>
-          <td><ul><li>나의 아이덴티티를 보여 주는 첫 화면: 레드 배경의 고양이 3D 모션과 타이틀로 압도한다.</li></ul></td>
+          <th scope="row"><span class="tag">필수</span></th>
+          <td>나의 아이덴티티를 보여 주는 첫 화면: 레드 배경의 고양이 3D 모션과 타이틀로 압도한다.</td>
         </tr>
         <tr>
-          <th scope="row">나중에</th>
-          <td><ul><li>들어올 때마다 첫 화면이 바뀌는 기능</li><li>사이트에 들어올 때 힙한 음악이 나오는 기능</li><li>YZA Voku 사이트처럼 펼쳐지는 아카이브</li></ul></td>
+          <th scope="row"><span class="tag later">나중에</span></th>
+          <td>들어올 때마다 첫 화면이 바뀌는 기능</td>
+        </tr>
+        <tr>
+          <th scope="row"><span class="tag later">나중에</span></th>
+          <td>사이트에 들어올 때 힙한 음악이 나오는 기능</td>
+        </tr>
+        <tr>
+          <th scope="row"><span class="tag later">나중에</span></th>
+          <td>YZA Voku 사이트처럼 펼쳐지는 아카이브</td>
         </tr>
       </table>
     </section>
