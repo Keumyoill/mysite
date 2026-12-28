@@ -25,6 +25,16 @@
     th, td { padding: 12px 16px; border: 1px solid #c4c7cc; text-align: left; vertical-align: top; }
     th { width: 11em; background: #f4f5f6; font-weight: 700; }
     ul { padding-left: 1.2em; }
+    /* 첫 화면 제목 시안 */
+    @font-face { font-family: "Archivo"; src: url("../fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; }
+    .mock { container-type: inline-size; margin: 6px 0 20px; }
+    .mock:last-child { margin-bottom: 6px; }
+    .mock div { display: flex; flex-direction: column; justify-content: flex-end; aspect-ratio: 16 / 10; padding: 5cqw; color: #fff; background: #030303; font-family: "Archivo", sans-serif; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    .mock b { display: block; font-weight: 800; font-stretch: 125%; line-height: 0.95; letter-spacing: -0.05em; white-space: nowrap; }
+    .mock .one { font-size: 14.5cqw; }
+    .mock .two { font-size: 12cqw; }
+    .mock .red { color: #d80002; }
+    .mock small { margin-top: 3cqw; font-size: max(1.8cqw, 9px); font-weight: 300; line-height: 1.4; }
     @media (max-width: 600px) {
       body { padding: 0; }
       .paper { padding: 32px 20px; border: 0; }
@@ -76,35 +86,101 @@
         </tr>
         <tr>
           <th scope="row">고른 방향</th>
-          <td>Peek: 나를 상징하는 캐릭터가 숨어서 방문자를 맞이하고, 작품을 조금씩 드러내는 사이트</td>
+          <td>레드 배경의 고양이 3D 모션이 첫 화면을 압도하는, 강렬하고 분위기 있는 사이트</td>
         </tr>
       </table>
     </section>
 
     <section>
-      <h2>2. 사이트의 목표</h2>
+      <h2>2. 기획 배경</h2>
       <table>
         <tr>
-          <th scope="row">① 보는 대상</th>
-          <td><ul><li>나를 처음 보는 회사 담당자</li><li>같이 일할 사람</li></ul></td>
+          <th scope="row">고른 방향</th>
+          <td>레드 배경의 고양이 3D 모션이 첫 화면을 압도하는, 강렬하고 분위기 있는 사이트</td>
         </tr>
         <tr>
-          <th scope="row">② 보여줄 것</th>
-          <td><ul><li>내가 만든 작업물</li><li>내가 할 줄 아는 것</li></ul></td>
+          <th scope="row">이 방향인 이유</th>
+          <td>취업할 때나 내 브랜드를 만들 때 내 미감을 보여 줄 곳이 필요하다. 작품만 모아 두지 않고 나 자체를 하나의 브랜드로 기억하게 하려고, 들어오는 순간 압도되는 첫 화면을 골랐다.</td>
         </tr>
         <tr>
-          <th scope="row">③ 다 보고 나서 하게 하고 싶은 것</th>
-          <td><ul><li>이메일로 연락한다</li><li>작업물을 더 자세히 본다</li></ul></td>
+          <th scope="row">한 줄 소개 후보</th>
+          <td><ul><li>Today is keumyoill. (오늘은 금요일)</li><li>You waited for keumyoill. (당신이 기다린 금요일)</li><li>No Mondays. Only keumyoill. (월요일은 없다. 오직 금요일뿐)</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="rowgroup" colspan="2">디자인</th>
+        </tr>
+        <tr>
+          <th scope="row">분위기</th>
+          <td>강렬하고 분위기 있게, 보는 사람을 압도한다. 키치한 느낌은 피한다.</td>
+        </tr>
+        <tr>
+          <th scope="row">색</th>
+          <td><ul><li>레드(#D80002): 첫 화면 배경</li><li>블랙(#030303): 고양이, 나머지 페이지의 바탕</li><li>화이트(#FFFFFF): 글자</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">글꼴</th>
+          <td><ul><li>Archivo</li><li>제목은 넓고 굵게, 나머지는 얇게</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">배치</th>
+          <td>고양이 3D 모션이 첫 화면의 중심이 되고, 제목은 왼쪽 아래에 크게 둔다.</td>
+        </tr>
+        <tr>
+          <th scope="row">첫 화면 제목 시안</th>
+          <td>
+            제목 글자를 비교하는 시안이다. 배경은 레드와 고양이 3D 모션으로 바뀐다.<br>
+            1안. Today is keumyoill.
+            <div class="mock"><div><b class="one">Today is</b><b class="one red">keumyoill.</b><small>Fashion design portfolio by Keum Yihyeon</small></div></div>
+            2안. No Mondays. Only keumyoill.
+            <div class="mock"><div><b class="two">No Mondays.</b><b class="two">Only</b><b class="two red">keumyoill.</b><small>Fashion design portfolio by Keum Yihyeon</small></div></div>
+          </td>
         </tr>
       </table>
     </section>
 
     <section>
-      <h2>3. 사이트 구성</h2>
+      <h2>3. 누가 보나</h2>
       <table>
+        <tr>
+          <th scope="row">누구</th>
+          <td>신입 패션디자이너를 뽑는 브랜드의 채용 담당자</td>
+        </tr>
+        <tr>
+          <th scope="row">왜 들어왔나</th>
+          <td>지원자의 미감과 실제로 만들 수 있는 옷을 보려고</td>
+        </tr>
+        <tr>
+          <th scope="row">가장 먼저 보고 싶은 것</th>
+          <td>졸업작품과 대표 작업물 2~3개</td>
+        </tr>
+        <tr>
+          <th scope="row">다 보고 나서 할 일</th>
+          <td>이메일로 면접 연락하기</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. 보여줄 것</h2>
+      <table>
+        <tr>
+          <th scope="row">내가 만든 작업물</th>
+          <td><ul><li>졸업작품</li><li>AI 활용 창작물</li><li>미감을 보여 줄 아카이브</li><li>학교 과제물</li><li>브랜드 분석물</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">내가 할 줄 아는 것</th>
+          <td>Profile 페이지에서 보여 준다.</td>
+        </tr>
+        <tr>
+          <th scope="rowgroup" colspan="2">어느 페이지에서 보여 주나</th>
+        </tr>
         <tr>
           <th scope="row">Home</th>
           <td>이름과 대표 이미지, 각 페이지로 가는 길</td>
+        </tr>
+        <tr>
+          <th scope="row">Profile</th>
+          <td>소개, 학력, 경력, 수상, 할 줄 아는 것, 이력서 PDF</td>
         </tr>
         <tr>
           <th scope="row">Collection</th>
@@ -124,11 +200,7 @@
         </tr>
         <tr>
           <th scope="row">Archive</th>
-          <td>내 미감을 보여 주는 이미지 모음과 출처</td>
-        </tr>
-        <tr>
-          <th scope="row">Profile</th>
-          <td>소개, 학력, 경력, 수상, 할 줄 아는 것, 이력서 PDF</td>
+          <td>내 미감을 보여 주는 이미지와 출처를 디지털 전시처럼 둘러보는 아카이브 사이트<ul><li>입구: 전시 제목과 대표 이미지</li><li>전시실: 주제별로 고른 이미지를 한 점씩 크게 보기</li><li>작품 보기: 큰 이미지와 제목, 출처</li><li>저장소: 모은 이미지를 한눈에 보기</li></ul>자세한 내용은 <a href="archive-plan.html">아카이브 기획서</a>에 있다.</td>
         </tr>
         <tr>
           <th scope="row">Contact<br>(모든 페이지 아래)</th>
@@ -138,10 +210,38 @@
     </section>
 
     <section>
-      <h2>4. 참고 사이트</h2>
+      <h2>5. 본 다음 할 일</h2>
       <table>
         <tr>
-          <th scope="row">사이트</th>
+          <th scope="row">가장 바라는 일</th>
+          <td>이메일로 연락한다</td>
+        </tr>
+        <tr>
+          <th scope="row">그다음 바라는 일</th>
+          <td>작업물을 더 자세히 본다</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>6. 핵심 기능</h2>
+      <table>
+        <tr>
+          <th scope="row">필수</th>
+          <td><ul><li>나의 아이덴티티를 보여 주는 첫 화면: 레드 배경의 고양이 3D 모션과 타이틀로 압도한다.</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">나중에</th>
+          <td><ul><li>들어올 때마다 첫 화면이 바뀌는 기능</li><li>사이트에 들어올 때 힙한 음악이 나오는 기능</li><li>YZA Voku 사이트처럼 펼쳐지는 아카이브</li></ul></td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>7. 참고 사이트</h2>
+      <table>
+        <tr>
+          <th scope="row">포트폴리오 참고 사이트</th>
           <td>Yuta Abe (<a href="https://yutaabe.com/">yutaabe.com</a>)</td>
         </tr>
         <tr>
@@ -150,11 +250,19 @@
         </tr>
         <tr>
           <th scope="row">참고할 점<br>(제안)</th>
-          <td><ul><li>캐릭터 하나가 사이트의 얼굴이 되어 한 번 보면 기억에 남는다.</li><li>페이지를 옮겨도 캐릭터가 모습을 바꾸며 계속 따라온다.</li><li>작업 이름을 아주 큰 글자로 늘어놓고, 옆에 작은 이미지를 함께 보여 준다.</li><li>메뉴는 작게 구석에 두어 캐릭터와 작업에 눈이 간다.</li></ul></td>
+          <td><ul><li>첫 화면을 가득 채우는 3D 모션으로 들어오는 순간 압도한다.</li><li>작업 이름을 아주 큰 글자로 늘어놓고, 옆에 작은 이미지를 함께 보여 준다.</li><li>메뉴는 작게 구석에 두어 3D 모션과 작업에 눈이 간다.</li></ul></td>
         </tr>
         <tr>
           <th scope="row">다르게 할 점<br>(제안)</th>
-          <td>이 사이트도 고양이를 쓰므로 모양과 움직임을 따라 하지 않는다. 나는 레드 벽 뒤에 숨어 눈만 내미는 장면과 패션으로 차이를 둔다.</td>
+          <td>고양이의 모양과 움직임을 그대로 따라 하지 않는다. 검은 화면 대신 레드 배경을 쓰고, 고양이가 페이지마다 따라다니게 하지 않는다.</td>
+        </tr>
+        <tr>
+          <th scope="row">아카이브 참고 사이트</th>
+          <td>YZA Voku (<a href="https://www.yzavoku.com/?ref=siteinspire">yzavoku.com</a>)</td>
+        </tr>
+        <tr>
+          <th scope="row">아카이브에서 참고할 점<br>(제안)</th>
+          <td><ul><li>큰 이미지를 옆으로 이어 붙이고, 작은 이미지들을 원 모양으로 둘러 골라 보게 한다.</li><li>작은 이미지를 번호와 함께 넓은 간격으로 늘어놓는다.</li><li>글과 메뉴를 아주 작게 두어 이미지가 주인공이 된다.</li></ul></td>
         </tr>
       </table>
     </section>

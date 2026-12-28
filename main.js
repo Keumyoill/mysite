@@ -69,10 +69,10 @@ function gallery(items, className, showCaption = true) {
 const pages = {
   home(main) {
     const items = [
+      ["Profile", "profile.html", site.home.profile],
       ["Collection", "collection.html", site.home.collection],
       ["Brand Analysis", "brand-analysis.html", site.home.brandAnalysis],
       ["Archive", "archive.html", site.home.archive],
-      ["Profile", "profile.html", site.home.profile],
     ];
     main.append(
       el("div", "lead", picture(site.home.image, "")),
