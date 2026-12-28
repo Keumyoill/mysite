@@ -35,6 +35,11 @@
     th[colspan] { padding-top: 40px; color: #030303; font-size: 1.125rem; font-weight: 800; }
     ul { padding-left: 1.1em; }
     li::marker { color: #9a9ea5; }
+    /* Collection 안의 표 */
+    .inner { margin-top: 14px; border: 1px solid #e2e3e6; }
+    .inner th, .inner td { padding: 12px 16px; }
+    .inner th { width: 8em; background: #f6f6f7; }
+    .inner tr:last-child > * { border-bottom: 0; }
     /* 색 견본 */
     .colors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 0; list-style: none; }
     .colors span { display: block; height: 96px; margin-bottom: 10px; border: 1px solid #d5d7db; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
@@ -58,6 +63,9 @@
       th { padding: 16px 0 4px; border-bottom: 0; }
       td { padding: 0 0 16px; }
       th[colspan] { padding: 32px 0 10px; border-bottom: 1px solid #e2e3e6; }
+      .inner th { width: 100%; padding: 10px 14px; }
+      .inner td { padding: 10px 14px 14px; }
+      .inner tr:first-child td { border-bottom: 1px solid #e2e3e6; }
       .colors { gap: 10px; }
       .colors span { height: 72px; }
     }
@@ -196,24 +204,21 @@
           <th scope="rowgroup" colspan="2">어느 페이지에서 보여 주나</th>
         </tr>
         <tr>
-          <th scope="row">Profile</th>
-          <td>소개, 학력, 경력, 수상, 할 줄 아는 것, 이력서 PDF</td>
-        </tr>
-        <tr>
           <th scope="row">Home</th>
           <td>이름과 대표 이미지, 각 페이지로 가는 길</td>
         </tr>
         <tr>
+          <th scope="row">Profile</th>
+          <td>소개, 학력, 경력, 수상, 할 줄 아는 것, 이력서 PDF</td>
+        </tr>
+        <tr>
           <th scope="row">Collection</th>
-          <td>졸업작품의 콘셉트와 룩. 아래의 Process와 Lookbook으로 이어진다.</td>
-        </tr>
-        <tr>
-          <th scope="row">Process<br>(Collection 안)</th>
-          <td>리서치, 스케치, 원단, 패턴, 가봉, 완성까지 만드는 과정</td>
-        </tr>
-        <tr>
-          <th scope="row">Lookbook<br>(Collection 안)</th>
-          <td>룩 사진을 옆으로 넘겨 보는 화보</td>
+          <td>졸업작품의 콘셉트와 룩. 아래의 Lookbook과 Process로 이어진다.
+            <table class="inner">
+              <tr><th scope="row">Lookbook</th><td>룩 사진을 옆으로 넘겨 보는 화보</td></tr>
+              <tr><th scope="row">Process</th><td>리서치, 스케치, 원단, 패턴, 가봉, 완성까지 만드는 과정</td></tr>
+            </table>
+          </td>
         </tr>
         <tr>
           <th scope="row">Brand Analysis</th>
